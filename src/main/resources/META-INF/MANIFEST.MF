@@ -1,0 +1,3 @@
+Premain-Class: io.github.epicvon2468.mavity_mixin.PreMain
+Can-Redefine-Classes: true
+Can-Retransform-Classes: true
