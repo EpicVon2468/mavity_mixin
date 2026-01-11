@@ -25,6 +25,7 @@ kotlin {
 	kotlinDaemonJvmArgs = listOf("-XX:+UseCompactObjectHeaders", "--enable-native-access=ALL-UNNAMED")
 }
 
+// TODO: You can load user agents at runtime.  Use that instead.
 // Why this isn't default behaviour, I don't know.  But this works, so yay?
 tasks.jar.get().apply {
 	manifest {
@@ -37,6 +38,11 @@ repositories {
 }
 
 dependencies {
+	implementation("org.ow2.asm:asm:9.9.1")
+	implementation("org.ow2.asm:asm-analysis:9.9.1")
+	implementation("org.ow2.asm:asm-commons:9.9.1")
+	implementation("org.ow2.asm:asm-tree:9.9.1")
+	implementation("org.ow2.asm:asm-util:9.9.1")
 	// TODO: Swap out for ObjectWeb ASM (?)
 	implementation("org.javassist:javassist:3.30.2-GA")
 }
